@@ -11,7 +11,7 @@ Validar el correcto funcionamiento de la aplicación e identificar defectos medi
 -Pruebas exploratorias
 -Validación de funcionalidades principales
 
-##Estructura del repositorio
+##Estructura del repositorio:
 -`/test-plan` Documento de planificación de pruebas.
 -`test-cases` Casos de prueba (gestionados en Kiwi TCMS).
 -`bug-reports` Reportes de bugs y template.
@@ -20,12 +20,12 @@ Validar el correcto funcionamiento de la aplicación e identificar defectos medi
 -Gestión de test cases: Kiwi TCMS
 -Documentación: Github
 
-##Test Cases
+##Test Cases:
 Los casos de prueba se encuentran en kiwi TCMS:
 (insertar link)
 
-##Bug Reports
+##Bug Reports:
 Los bugs encontrados se documentan en la carpeta -`/bug-reports`.
 
-##Autor
+##Autor:
 Proyecto ralizado como práctica de QA Testing por Victoria Rosas
