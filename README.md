@@ -1,7 +1,7 @@
 # Testing-Port-App
 ##QA TESTING PROJECT
 ##Description:
-Este proyecto contiene el rpoceso de testing realizado sobre una aplicación portuaria, incluyendo panificación, diseño de pruebas y reporte de errores.
+Este proyecto contiene el proceso de testing realizado sobre una aplicación portuaria, incluyendo panificación, diseño de pruebas y reporte de errores.
 
 ##Objetivo:
 Validar el correcto funcionamiento de la aplicación e identificar defectos mediante pruebas manuales.
